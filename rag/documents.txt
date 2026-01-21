@@ -1,0 +1,2 @@
+OpenGemini is a Gemini-inspired AI system that demonstrates
+agentic reasoning, tools, memory, safety, and RAG.

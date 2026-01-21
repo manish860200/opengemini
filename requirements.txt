@@ -1,0 +1,10 @@
+python-dotenv
+numpy
+faiss-cpu
+sentence-transformers
+transformers
+torch
+fastapi
+uvicorn
+streamlit
+requests

@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+.env
+
+# OS
+.DS_Store
+
+# FAISS index (optional – comment if you want to keep it)
+rag/*.index
+rag/*.docs
